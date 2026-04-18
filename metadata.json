@@ -1,0 +1,6 @@
+{
+  "name": "EKF SLAM Simulator",
+  "description": "Interactive 2D simulation of Extended Kalman Filter SLAM for robotics education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
